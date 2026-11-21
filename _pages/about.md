@@ -10,6 +10,7 @@ Hi, I am currently a PhD student at ShanghaiTech University under the supervisio
 
 ## 📰 News
 
+- *2026.11.21*, I took part in the masterclass held during The Philadelphia Orchestra's Campus Visit to ShanghaiTech University. It was truly an unforgettable experience!
 - *2026.07.19*, 2026 Special Concert of ShanghaiTech Orchestra (拾音赴远) has concluded successfully! Congratulations and Happy 10th anniversary to our orchestra! It's a great honor to share this special moment with my friends.
 - *2026.06.24*, Our paper Fine-grained Classification of A Million Life Trajectories from Wikipedia has been accepted as Oral by ICSC 2026!
 - *2026.05.01*, Our paper Sample from What You See: Visuomotor Policy Learning via Diffusion Bridge with Observation-Embedded Stochastic Differential Equation has been accepted as a poster by ICML 2026.
