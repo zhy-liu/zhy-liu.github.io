@@ -1,0 +1,7 @@
+# https://zhy-liu.github.io/robots.txt
+# Crawling is allowed everywhere; /assets/ is deliberately NOT disallowed
+# because Google needs the CSS/JS to render the pages correctly.
+User-agent: *
+Allow: /
+
+Sitemap: https://zhy-liu.github.io/sitemap.xml

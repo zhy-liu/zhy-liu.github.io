@@ -17,6 +17,20 @@ author:
   googlescholar: "https://scholar.google.com/citations?user=Fdtto0wAAAAJ&hl=en"
   github: "zhy-liu"
 
+# Structured data for search engines. When set, _includes/seo.html emits a
+# schema.org "Person" JSON-LD block, and every entry under `links` becomes a
+# "sameAs" value -- the signal Google uses to decide that these profiles are
+# all the same person. Add ORCID / LinkedIn / Semantic Scholar below once you
+# have them; the URLs must match your profiles exactly.
+social:
+  type: "Person"
+  name: "刘昭阳 Zhaoyang Liu"
+  links:
+    - "https://scholar.google.com/citations?user=Fdtto0wAAAAJ&hl=en"
+    - "https://github.com/zhy-liu"
+    # - "https://orcid.org/0000-0002-0000-0000"
+    # - "https://www.linkedin.com/in/your-id"
+
 breadcrumbs: false
 read_more: "disabled"
 comments:
@@ -81,3 +95,12 @@ plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
   - jemoji
+
+# --- Search engine ownership verification --------------------------------
+# Google Search Console -> Add property -> URL prefix -> https://zhy-liu.github.io/
+# -> HTML tag method -> copy ONLY the value of the "content" attribute, then
+# uncomment the matching line below, commit and push. The tag is emitted by
+# _includes/seo.html. After verifying, submit /sitemap.xml under "Sitemaps".
+# Bing Webmaster Tools (also powers Copilot / some AI answers) has the same flow.
+# google_site_verification: "PASTE_GOOGLE_TOKEN_HERE"
+# bing_site_verification: "PASTE_BING_TOKEN_HERE"

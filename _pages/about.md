@@ -2,6 +2,7 @@
 layout: single
 permalink: /
 author_profile: true
+description: "Zhaoyang Liu (刘昭阳), PhD student at ShanghaiTech University. Research interests: reinforcement learning, diffusion models, embodied AI and AI4Science."
 ---
 
 # About Me
