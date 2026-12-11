@@ -52,6 +52,7 @@ Hi, I am currently a PhD student at ShanghaiTech University under the supervisio
 
 ## 💬 Invited Talks
 
+- *2026.12.11*, Generative Reinforcement Learning, Tencent Cloud Embodied AI Technology Open Day (模力社区 T1).
 - *2026.07.11*, Sample from What You See: Visuomotor Policy Learning via Diffusion Bridge with Observation-Embedded Stochastic Differential Equation, ICML poster.
 - *2026.04.30*, Introduction to World Model, Computer Vision II **[CS272]**.
 - *2025.12.25*, Applications of generative models in Embodied AI, XSuperZone × NVIDIA “工赋上海”创新大会.
