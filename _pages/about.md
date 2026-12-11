@@ -41,6 +41,7 @@ Hi, I am currently a PhD student at ShanghaiTech University under the supervisio
 
 ## 💻 Work Experience / Internships
 
+- *2026.12.01 - present*, Dexterous Manipulation Algorithm Intern, InstAdapt, Shanghai.
 - *2022.08 - 2023.08*, Software Engineer, Huawei Technologies Co., Ltd., Shenzhen.
 
 ## 🕴️ Services
