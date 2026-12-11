@@ -11,6 +11,7 @@ Hi, I am currently a PhD student at ShanghaiTech University under the supervisio
 
 ## 📰 News
 
+- *2026.12.11*, I gave a talk on generative reinforcement learning at the Tencent Cloud Embodied AI Technology Open Day (模力社区 T1).
 - *2026.12.01*, I joined InstAdapt as an intern, working on motion tracking for dexterous hands.
 - *2026.11.21*, I took part in the masterclass held during The Philadelphia Orchestra's Campus Visit to ShanghaiTech University. It was truly an unforgettable experience!
 - *2026.07.19*, 2026 Special Concert of ShanghaiTech Orchestra (拾音赴远) has concluded successfully! Congratulations and Happy 10th anniversary to our orchestra! It's a great honor to share this special moment with my friends.
